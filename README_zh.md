@@ -62,8 +62,8 @@
 
 ```bash
 # 克隆仓库
-git clone https://github.com/YOUR_USERNAME/gaussianwm.git
-cd gaussianwm
+git clone https://github.com/Air-0000/3dgs-snn-world-model.git
+cd 3dgs-snn-world-model
 
 # 运行安装脚本
 bash install.sh
